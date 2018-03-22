@@ -10,7 +10,6 @@ Before the deal begins, player places a bet (from 1 till 2,000,000,000).
 
 The player to the left goes first and must decide whether to "stand" (not ask for another card) or "hit" (ask for another card in an attempt to get closer to a count of 21, or even hit 21 exactly). Thus, a player may stand on the two cards originally dealt him, or he may ask the dealer for additional cards, one at a time, until he either decides to stand on the total (if it is 21 or under). In the latter case, the player loses and the dealer collects the bet wagered. The dealer then turns to the next player to his left and serves him in the same manner.
 
-
 ### About this game:
 First of all - player should enter his name.
 After that - program asking:
@@ -22,8 +21,9 @@ Player have a choice - hit or stand.
 Hit - dealer gives one more card to the user 
 Stand -  dealer opens his card
 Winner is thouse, who has a count of cards as close to 21 as possible, without going over 21.
-If no one won - player loose his money and game starting again.
+If no one won - player loose his money - the game starting again.
+If player has no money for bet - the game over, but everyone have one more chance.
 
-
+In each step user can exit. For exit just enter "exit".
 
 
