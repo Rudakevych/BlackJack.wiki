@@ -24,6 +24,6 @@ The winner is the one, whose total value is as close to 21 as possible, without 
 If no one wins, player looses his money and the game starts again.
 If player has no money for bet - the game is over and a new game can be started with new bank.
 
-User can exit at any step by entering "exit".
+User can exit at latest step by entering "exit".
 
 
